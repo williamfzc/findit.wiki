@@ -5,7 +5,7 @@
 - 图像识别效果更精确势必需要更高的算力。服务化之后，计算部分可以使用局域网内更高配置的机器来执行。
 - 顺带解决大量模板图片的管理问题。
 
-![](../pics/cs.png)
+![](https://user-images.githubusercontent.com/13421694/57979135-c6ebf880-7a4b-11e9-87bc-5b80e0756d35.png)
 
 通过配置，findit-client 能够连接到本地或者远程的 findit-server，以适应不同的需求。换言之，你可以在其他设备上使用client直接调用远程的findit，而本地无需opencv环境。这种做法使得你能够在更低配置的客户机（例如树莓派等）上使用findit服务。
 
@@ -41,11 +41,11 @@ docker-compose up -d
 
 例如你有两张图片，分别是微信图标：
 
-![wechat_icon](../pics/wechat_logo.png)
+![wechat_icon](https://github.com/williamfzc/findit/blob/master/sample/pics/wechat_logo.png)
 
 与包含微信图标的手机截图：
 
-![wechat_screen](../pics/screen.png)
+![wechat_screen](https://github.com/williamfzc/findit/blob/master/sample/pics/screen.png)
 
 我们希望找到微信图标在手机截图出现的位置。
 
