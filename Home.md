@@ -1,1 +1,3 @@
-Welcome to the findit wiki!
+该wiki为findit的官方文档。
+
+请从右边目录开始，查看你需要的内容。
