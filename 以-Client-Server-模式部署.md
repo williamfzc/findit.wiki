@@ -41,11 +41,11 @@ docker-compose up -d
 
 例如你有两张图片，分别是微信图标：
 
-![wechat_icon](https://github.com/williamfzc/findit/blob/master/sample/pics/wechat_logo.png)
+![wechat_icon](../pics/wechat_logo.png)
 
 与包含微信图标的手机截图：
 
-![wechat_screen](https://github.com/williamfzc/findit/blob/master/sample/pics/screen.png)
+![wechat_screen](../pics/screen)
 
 我们希望找到微信图标在手机截图出现的位置。
 
