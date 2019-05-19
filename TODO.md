@@ -1,3 +1,0 @@
-- [x] support mask in template matching
-- [x] support sift (feature matching)
-- [x] better API and project structure
