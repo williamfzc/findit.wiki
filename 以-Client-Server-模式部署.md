@@ -41,11 +41,11 @@ docker-compose up -d
 
 例如你有两张图片，分别是微信图标：
 
-![wechat_icon](../pics/wechat_logo.png)
+![wechat_icon](https://github.com/williamfzc/findit/blob/master/sample/pics/wechat_logo.png)
 
 与包含微信图标的手机截图：
 
-![wechat_screen](../pics/screen)
+![wechat_screen](https://github.com/williamfzc/findit/blob/master/sample/pics/screen.png)
 
 我们希望找到微信图标在手机截图出现的位置。
 
@@ -53,7 +53,7 @@ docker-compose up -d
 
 2. 创建一个文件夹 `desktop`，上传微信图标 `wechat_logo.png`。
 
-![](../pics/filebrowser_ui.png)
+![filebrowser](https://user-images.githubusercontent.com/13421694/57979536-ab83ec00-7a51-11e9-9260-be06e5820683.png)
 
 3. 服务端配置就完成了！可以在 `127.0.0.1:29411` 上看到你的图片。接下来你就可以直接在 client 中根据路径来使用。
 
