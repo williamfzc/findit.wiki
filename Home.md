@@ -1,3 +1,1 @@
-该wiki为findit的官方文档。
-
-请从右边目录开始，查看你需要的内容。
+文档迁移至 https://williamfzc.github.io/findit/#/
